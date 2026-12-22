@@ -44,6 +44,10 @@ Unknown or malformed tags remain visible. Remove tags from your content before u
 
 The visitor’s browser loads `https://<host>/js/plandalf-sdk.js` asynchronously once on pages with an element, or on every page if you select that option. On other pages a small local script watches for cached or dynamically inserted elements. Plandalf receives the visitor’s IP address and request headers when the browser connects. The script runs in the page and may contact payment providers. Review your privacy notice and [content security policy](https://plandalf.com/docs/help/troubleshooting#csp). This filter stores site settings only, needs no API key and makes no server requests to Plandalf.
 
+## Test before you sell
+
+Test needs your site's address in Plandalf under **Settings → Advanced → Test domains**, and a Stripe test account. Without both, buyers get a live checkout even when the mode is Test. Look for the yellow **Test mode** strip before you pay with a test card. See [Test mode](https://plandalf.com/docs/get-started/test-mode).
+
 ## Development
 
 Install the plugin in a disposable Moodle instance, then run `MOODLE_ROOT=/path/to/moodle ./test.sh` in the source repository with PHP and Node.js. Use the directory containing config.php. The script uses Moodle CodeSniffer when installed under .sandbox/tools. The prepared local sandbox uses `./sandbox.sh` on port 18762.
