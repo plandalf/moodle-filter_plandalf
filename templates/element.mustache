@@ -1,0 +1,39 @@
+{{!
+    This file is part of Moodle - http://moodle.org/
+
+    Moodle is free software: you can redistribute it and/or modify
+    it under the terms of the GNU General Public License as published by
+    the Free Software Foundation, either version 3 of the License, or
+    (at your option) any later version.
+
+    Moodle is distributed in the hope that it will be useful,
+    but WITHOUT ANY WARRANTY; without even the implied warranty of
+    MERCHANTABILITY or FITNESS FOR A PARTICULAR PURPOSE.  See the
+    GNU General Public License for more details.
+
+    You should have received a copy of the GNU General Public License
+    along with Moodle.  If not, see <http://www.gnu.org/licenses/>.
+}}
+{{!
+    @template filter_plandalf/element
+
+    One Plandalf filter.
+
+    Example context (json):
+    {
+        "button": true,
+        "slug": "course",
+        "mode": "test",
+        "frame": "modal",
+        "label": "Buy now"
+    }
+}}
+{{#button}}
+<button type="button" class="btn btn-primary" data-plandalf-present="{{slug}}" data-plandalf-mode="{{mode}}" data-plandalf-frame="{{frame}}"{{#size}} data-plandalf-size="{{size}}"{{/size}}{{#apply}} data-plandalf-apply-promo="{{apply}}"{{/apply}}>{{label}}</button>
+{{/button}}
+{{#checkout}}
+<div data-plandalf-mount="{{slug}}" data-plandalf-mode="{{mode}}"></div>
+{{/checkout}}
+{{#timer}}
+<div data-plandalf-promo="{{slug}}" data-plandalf-frame="{{frame}}"></div>
+{{/timer}}
